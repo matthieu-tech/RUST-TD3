@@ -1,6 +1,6 @@
 # Loglyzer - Production-Ready Log Analyzer
 
-A high-performance CLI tool for analyzing log files, built with Rust. This project implements all features from the Rust CLI Workshop (3 hours).
+A high-performance CLI tool for analyzing log files, built with Rust. This project implements all features from the Rust CLI Workshop.
 
 ## Features
 
@@ -20,7 +20,7 @@ A high-performance CLI tool for analyzing log files, built with Rust. This proje
 
 1. Clone the repository:
 ```bash
-git clone <your-repository-url>
+git clone <repository-url>
 cd rust-td3/loglyzer
 ```
 
@@ -257,8 +257,4 @@ errors_by_hour,10:00,2
 
 ## Author
 
-Built as part of the Rust CLI Workshop - ESILV 2025-26
-
-## License
-
-Educational project - ESILV
+Matthieu BALLISTE - FINTECH A4 student at ESILV
