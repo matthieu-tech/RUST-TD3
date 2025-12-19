@@ -1,0 +1,36 @@
+# Rust build artifacts
+/target
+Cargo.lock
+
+# Generated log files (keep sample.log for testing)
+large.log
+*.log
+!sample.log
+
+# Output files from the tool
+results.txt
+results.json
+results.csv
+analysis.txt
+analysis.json
+full_report.txt
+large_errors.json
+*.txt
+*.json
+*.csv
+!Cargo.toml
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
